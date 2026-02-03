@@ -1,0 +1,62 @@
+{
+  "brand": {
+    "primary": {
+      "name": "Upto Orange",
+      "hex": "#FF7342",
+      "rgb": "255, 115, 66",
+      "usage": "Primary Accents / Action Buttons"
+    },
+    "secondary": {
+      "name": "Skills Teal",
+      "hex": "#00BFA5",
+      "rgb": "0, 191, 165",
+      "usage": "Primary Brand Color / Headers"
+    },
+    "accent": {
+      "name": "Dark Slate",
+      "hex": "#2D3436",
+      "rgb": "45, 52, 54",
+      "usage": "Primary Typography"
+    }
+  },
+  "neutrals": {
+    "black": {
+      "hex": "#1A1A1A",
+      "rgb": "26, 26, 26"
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "rgb": "255, 255, 255"
+    },
+    "lightGray": {
+      "hex": "#F5F5F5",
+      "rgb": "245, 245, 245"
+    },
+    "mediumGray": {
+      "hex": "#CCCCCC",
+      "rgb": "204, 204, 204"
+    },
+    "darkGray": {
+      "hex": "#333333",
+      "rgb": "51, 51, 51"
+    }
+  },
+  "semantic": {
+    "success": {
+      "hex": "#28A745",
+      "rgb": "40, 167, 69"
+    },
+    "warning": {
+      "hex": "#FFC107",
+      "rgb": "255, 193, 7"
+    },
+    "error": {
+      "hex": "#DC3545",
+      "rgb": "220, 53, 69"
+    },
+    "info": {
+      "hex": "#17A2B8",
+      "rgb": "23, 162, 184"
+    }
+  }
+}
