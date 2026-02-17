@@ -15,8 +15,8 @@ export const UptoSkillsTheme = {
   // Brand Colors
   colors: {
     // Primary Colors
-    orange: '#FF7342',      // Upto Orange - Primary Accents / Action Buttons
-    teal: '#00BFA5',        // Skills Teal - Primary Brand Color / Headers
+    orange: '#ff6d34',      // Upto Orange - Primary Accents / Action Buttons
+    green: '#00bea3',       // Skills Green - Primary Brand Color / Headers
     
     // Typography
     text: '#2D3436',        // Dark Slate - Primary Typography
@@ -31,7 +31,7 @@ export const UptoSkillsTheme = {
     black: '#1A1A1A',
     
     // Semantic Colors
-    success: '#00BFA5',
+    success: '#00bea3',
     error: '#E74C3C',
     warning: '#F39C12',
     info: '#3498DB',
@@ -125,7 +125,7 @@ export const createThemeStyles = (theme = UptoSkillsTheme) => ({
     borderRadius: theme.borderRadius.medium,
   },
   secondaryButton: {
-    backgroundColor: theme.colors.teal,
+    backgroundColor: theme.colors.green,
     paddingVertical: theme.spacing.md,
     paddingHorizontal: theme.spacing.lg,
     borderRadius: theme.borderRadius.medium,

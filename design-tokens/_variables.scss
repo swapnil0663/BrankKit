@@ -1,0 +1,203 @@
+/**
+ * UptoSkills Design System - SCSS Variables
+ * Generated from design tokens
+ * @version 1.0.0
+ */
+
+// ========================================
+// BRAND COLORS
+// ========================================
+$color-brand-orange: #ff6d34;
+$color-brand-green: #00bea3;
+$color-brand-dark-slate: #2D3436;
+
+// ========================================
+// NEUTRAL COLORS
+// ========================================
+$color-white: #FFFFFF;
+$color-black: #1A1A1A;
+
+$color-gray-50: #F5F5F5;
+$color-gray-100: #E8E8E8;
+$color-gray-200: #CCCCCC;
+$color-gray-300: #B3B3B3;
+$color-gray-400: #999999;
+$color-gray-500: #808080;
+$color-gray-600: #666666;
+$color-gray-700: #4D4D4D;
+$color-gray-800: #333333;
+$color-gray-900: #1A1A1A;
+
+// Gray Scale Map
+$grays: (
+  50: $color-gray-50,
+  100: $color-gray-100,
+  200: $color-gray-200,
+  300: $color-gray-300,
+  400: $color-gray-400,
+  500: $color-gray-500,
+  600: $color-gray-600,
+  700: $color-gray-700,
+  800: $color-gray-800,
+  900: $color-gray-900
+);
+
+// ========================================
+// SEMANTIC COLORS
+// ========================================
+$color-success: #00bea3;
+$color-error: #E74C3C;
+$color-warning: #F39C12;
+$color-info: #3498DB;
+
+// ========================================
+// TYPOGRAPHY
+// ========================================
+$font-family-primary: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-family-heading: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-family-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+
+// Font Sizes
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-base: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 22px;
+$font-size-2xl: 28px;
+$font-size-3xl: 36px;
+$font-size-4xl: 48px;
+$font-size-5xl: 64px;
+
+$font-sizes: (
+  xs: $font-size-xs,
+  sm: $font-size-sm,
+  base: $font-size-base,
+  lg: $font-size-lg,
+  xl: $font-size-xl,
+  2xl: $font-size-2xl,
+  3xl: $font-size-3xl,
+  4xl: $font-size-4xl,
+  5xl: $font-size-5xl
+);
+
+// Font Weights
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// ========================================
+// SPACING (8px grid system)
+// ========================================
+$spacing-0: 0px;
+$spacing-1: 4px;
+$spacing-2: 8px;
+$spacing-3: 12px;
+$spacing-4: 16px;
+$spacing-5: 20px;
+$spacing-6: 24px;
+$spacing-8: 32px;
+$spacing-10: 40px;
+$spacing-12: 48px;
+$spacing-16: 64px;
+$spacing-20: 80px;
+$spacing-24: 96px;
+
+$spacers: (
+  0: $spacing-0,
+  1: $spacing-1,
+  2: $spacing-2,
+  3: $spacing-3,
+  4: $spacing-4,
+  5: $spacing-5,
+  6: $spacing-6,
+  8: $spacing-8,
+  10: $spacing-10,
+  12: $spacing-12,
+  16: $spacing-16,
+  20: $spacing-20,
+  24: $spacing-24
+);
+
+// ========================================
+// BORDER RADIUS
+// ========================================
+$radius-none: 0px;
+$radius-sm: 4px;
+$radius-base: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-xl: 24px;
+$radius-full: 9999px;
+
+$border-radius: (
+  none: $radius-none,
+  sm: $radius-sm,
+  base: $radius-base,
+  md: $radius-md,
+  lg: $radius-lg,
+  xl: $radius-xl,
+  full: $radius-full
+);
+
+// ========================================
+// SHADOWS
+// ========================================
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-base: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+$shadows: (
+  sm: $shadow-sm,
+  base: $shadow-base,
+  md: $shadow-md,
+  lg: $shadow-lg,
+  xl: $shadow-xl
+);
+
+// ========================================
+// BREAKPOINTS
+// ========================================
+$breakpoint-mobile: 320px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-wide: 1440px;
+$breakpoint-ultrawide: 1920px;
+
+$breakpoints: (
+  mobile: $breakpoint-mobile,
+  tablet: $breakpoint-tablet,
+  desktop: $breakpoint-desktop,
+  wide: $breakpoint-wide,
+  ultrawide: $breakpoint-ultrawide
+);
+
+// ========================================
+// ANIMATION
+// ========================================
+$duration-fast: 150ms;
+$duration-base: 300ms;
+$duration-slow: 500ms;
+
+$easing-ease: ease;
+$easing-ease-in: cubic-bezier(0.4, 0, 1, 1);
+$easing-ease-out: cubic-bezier(0, 0, 0.2, 1);
+$easing-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+// ========================================
+// Z-INDEX SCALE
+// ========================================
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
